@@ -1,7 +1,5 @@
 # Getting Started
 
-## Installation
-
 ## Menu
 
 ## MPD Profile
