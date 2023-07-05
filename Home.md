@@ -4,7 +4,9 @@
 
 ## MPD Profile
 
-## Common Table Menu
+## Context Menu
+
+## Table Edit
 
 ## Shortcut Keys
 
